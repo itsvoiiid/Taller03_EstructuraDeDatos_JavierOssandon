@@ -22,6 +22,11 @@ static void probar(Grafo& grafo,const Datos& datos,int o,int d){
     }else{
         std::cout << "BFS: sin camino" << std::endl;
     }
+    if(b.dfs(o,d,camino)){
+        std::cout << "DFS (" << camino.size()-1 << " clics)" << std::endl;
+    }else{
+        std::cout << "DFS: sin camino" << std::endl;
+    }
 }
 
 int main(){
